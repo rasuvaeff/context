@@ -11,6 +11,7 @@ use Rasuvaeff\Context\Internal\ContextState;
  */
 final readonly class ContextController
 {
+    /** @internal obtained from {@see Context::withCancel()} and the other `with*()` methods */
     public function __construct(private ContextState $state) {}
 
     /**
